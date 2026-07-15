@@ -1,3 +1,24 @@
 spring:
   application:
     name: expense-tracker-backend
+
+google:
+  client:
+    id: ${GOOGLE_CLIENT_ID}
+    secret: ${GOOGLE_CLIENT_SECRET}
+  redirect:
+    uri: http://localhost:8080/api/auth/callback
+
+  datasource:
+    url: jdbc:h2:mem:expensedb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
