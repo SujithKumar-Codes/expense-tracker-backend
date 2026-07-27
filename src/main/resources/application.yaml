@@ -2,6 +2,8 @@ spring:
   application:
     name: expense-tracker-backend
 
+
+
   datasource:
     url: ${EXPENSE_DB_URL:jdbc:h2:file:./data/expense-mcp;MODE=PostgreSQL;AUTO_SERVER=TRUE}
     driverClassName: ${EXPENSE_DB_DRIVER:org.h2.Driver}
@@ -20,12 +22,12 @@ spring:
 
   ai:
     model:
-      chat: ${SPRING_AI_CHAT_MODEL:openai}
+      chat: ${SPRING_AI_CHAT_MODEL:mistralai}
     mistralai:
-      api-key: ${MISTRAL_AI_API_KEY:}
+      api-key: ${MISTRAL_AI_API_KEY}
     mcp:
       client:
-        enabled: ${APP_AI_ENABLED:false}
+        enabled: ${APP_AI_ENABLED:true}
         type: SYNC
         stdio:
           connections:
@@ -41,3 +43,7 @@ google:
     secret: ${GOOGLE_CLIENT_SECRET}
   redirect:
     uri: http://localhost:8080/api/auth/callback
+
+app:
+  ai:
+    enabled: ${APP_AI_ENABLED:true}
