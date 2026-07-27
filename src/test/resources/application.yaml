@@ -1,0 +1,6 @@
+google:
+  client:
+    id: test-client-id
+    secret: test-client-secret
+  redirect:
+    uri: http://localhost:8080/api/auth/callback

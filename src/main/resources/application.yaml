@@ -3,10 +3,10 @@ spring:
     name: expense-tracker-backend
 
   datasource:
-    url: ${EXPENSE_DB_URL:jdbc:h2:mem:expensedb}
+    url: ${EXPENSE_DB_URL:jdbc:h2:file:./data/expense-mcp;MODE=PostgreSQL;AUTO_SERVER=TRUE}
     driverClassName: ${EXPENSE_DB_DRIVER:org.h2.Driver}
     username: ${EXPENSE_DB_USERNAME:sa}
-    password: ${EXPENSE_DB_PASSWORD:password}
+    password: ${EXPENSE_DB_PASSWORD:}
 
   jpa:
     database-platform: ${EXPENSE_DB_DIALECT:org.hibernate.dialect.H2Dialect}
@@ -17,6 +17,23 @@ spring:
     console:
       enabled: true
       path: /h2-console
+
+  ai:
+    model:
+      chat: ${SPRING_AI_CHAT_MODEL:openai}
+    mistralai:
+      api-key: ${MISTRAL_AI_API_KEY:}
+    mcp:
+      client:
+        enabled: ${APP_AI_ENABLED:false}
+        type: SYNC
+        stdio:
+          connections:
+            expense-tracker-mcp:
+              command: java
+              args:
+                - -jar
+                - ${EXPENSE_MCP_SERVER_JAR:../ExpenseTrackerMCP/target/ExpenseTrackerMCP-0.0.1-SNAPSHOT.jar}
 
 google:
   client:
