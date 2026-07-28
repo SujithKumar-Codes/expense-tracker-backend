@@ -11,7 +11,6 @@ spring:
     password: ${EXPENSE_DB_PASSWORD:}
 
   jpa:
-    database-platform: ${EXPENSE_DB_DIALECT:org.hibernate.dialect.H2Dialect}
     hibernate:
       ddl-auto: update
 
@@ -47,3 +46,8 @@ google:
 app:
   ai:
     enabled: ${APP_AI_ENABLED:true}
+
+logging:
+  level:
+    io.modelcontextprotocol: DEBUG
+    org.springframework.ai.mcp: DEBUG

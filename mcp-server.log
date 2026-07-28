@@ -1,0 +1,155 @@
+2026-07-28T08:45:19.100+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Starting ExpenseTrackerMcpApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 6044 (C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\ExpenseTrackerMCP\target\ExpenseTrackerMCP-0.0.1-SNAPSHOT.jar started by kumar in C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\expense-tracker-backend)
+2026-07-28T08:45:19.106+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-07-28T08:45:20.394+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-28T08:45:20.671+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 254 ms. Found 4 JPA repository interfaces.
+2026-07-28T08:45:21.255+05:30  WARN 6044 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T08:45:21.259+05:30  WARN 6044 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T08:45:21.282+05:30  WARN 6044 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T08:45:21.697+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-28T08:45:21.860+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.19.Final
+2026-07-28T08:45:23.040+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-28T08:45:23.163+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-28T08:45:23.459+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/expense-mcp user=SA
+2026-07-28T08:45:23.464+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-28T08:45:23.595+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/expense-mcp]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: EXPENSE-MCP/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-28T08:45:23.917+05:30  WARN 6044 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.apiTokenIssuedAt.
+2026-07-28T08:45:23.918+05:30  WARN 6044 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.lastSync.
+2026-07-28T08:45:25.019+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-28T08:45:25.111+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-28T08:45:25.272+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-28T08:45:26.889+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-07-28T08:45:27.208+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 10
+2026-07-28T08:45:27.208+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-07-28T08:45:27.212+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-07-28T08:45:27.215+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-07-28T08:45:27.219+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-07-28T08:45:27.597+05:30  INFO 6044 --- [ExpenseTrackerMCP] [pool-2-thread-1] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=spring-ai-mcp-client - expense-tracker-mcp, title=expense-tracker-mcp, version=1.0.0, description=null, icons=null, websiteUrl=null]
+2026-07-28T08:45:28.079+05:30  INFO 6044 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Started ExpenseTrackerMcpApplication in 9.927 seconds (process running for 11.0)
+2026-07-28T09:24:22.310+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Starting ExpenseTrackerMcpApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 12976 (C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\ExpenseTrackerMCP\target\ExpenseTrackerMCP-0.0.1-SNAPSHOT.jar started by kumar in C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\expense-tracker-backend)
+2026-07-28T09:24:22.316+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-07-28T09:24:24.192+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-28T09:24:24.581+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 361 ms. Found 4 JPA repository interfaces.
+2026-07-28T09:24:25.183+05:30  WARN 12976 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:24:25.190+05:30  WARN 12976 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:24:25.217+05:30  WARN 12976 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:24:25.642+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-28T09:24:25.837+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.19.Final
+2026-07-28T09:24:27.265+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-28T09:24:27.376+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-28T09:24:27.701+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/expense-mcp user=SA
+2026-07-28T09:24:27.705+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-28T09:24:27.849+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/expense-mcp]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: EXPENSE-MCP/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-28T09:24:28.204+05:30  WARN 12976 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.apiTokenIssuedAt.
+2026-07-28T09:24:28.206+05:30  WARN 12976 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.lastSync.
+2026-07-28T09:24:31.288+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-28T09:24:32.296+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-28T09:24:32.569+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-28T09:24:35.754+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-07-28T09:24:36.211+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 10
+2026-07-28T09:24:36.212+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-07-28T09:24:36.219+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-07-28T09:24:36.223+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-07-28T09:24:36.230+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-07-28T09:24:36.774+05:30  INFO 12976 --- [ExpenseTrackerMCP] [pool-2-thread-1] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=spring-ai-mcp-client - expense-tracker-mcp, title=expense-tracker-mcp, version=1.0.0, description=null, icons=null, websiteUrl=null]
+2026-07-28T09:24:37.431+05:30  INFO 12976 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Started ExpenseTrackerMcpApplication in 16.454 seconds (process running for 18.162)
+2026-07-28T09:24:37.467+05:30  INFO 12976 --- [ExpenseTrackerMCP] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-28T09:24:37.475+05:30  INFO 12976 --- [ExpenseTrackerMCP] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-28T09:24:38.920+05:30  INFO 12976 --- [ExpenseTrackerMCP] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-07-28T09:30:15.564+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Starting ExpenseTrackerMcpApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 22076 (C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\ExpenseTrackerMCP\target\ExpenseTrackerMCP-0.0.1-SNAPSHOT.jar started by kumar in C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\expense-tracker-backend)
+2026-07-28T09:30:15.567+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-07-28T09:30:16.928+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-28T09:30:17.202+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 252 ms. Found 4 JPA repository interfaces.
+2026-07-28T09:30:17.812+05:30  WARN 22076 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:30:17.815+05:30  WARN 22076 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:30:17.835+05:30  WARN 22076 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:30:18.209+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-28T09:30:18.420+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.19.Final
+2026-07-28T09:30:19.459+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-28T09:30:19.565+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-28T09:30:19.866+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/expense-mcp user=SA
+2026-07-28T09:30:19.873+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-28T09:30:20.037+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/expense-mcp]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: EXPENSE-MCP/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-28T09:30:20.446+05:30  WARN 22076 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.apiTokenIssuedAt.
+2026-07-28T09:30:20.447+05:30  WARN 22076 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.lastSync.
+2026-07-28T09:30:21.479+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-28T09:30:21.563+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-28T09:30:21.761+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-28T09:30:23.355+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-07-28T09:30:23.664+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 10
+2026-07-28T09:30:23.665+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-07-28T09:30:23.670+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-07-28T09:30:23.673+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-07-28T09:30:23.677+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-07-28T09:30:24.045+05:30  INFO 22076 --- [ExpenseTrackerMCP] [pool-2-thread-1] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=spring-ai-mcp-client - expense-tracker-mcp, title=expense-tracker-mcp, version=1.0.0, description=null, icons=null, websiteUrl=null]
+2026-07-28T09:30:24.461+05:30  INFO 22076 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Started ExpenseTrackerMcpApplication in 9.765 seconds (process running for 10.715)
+2026-07-28T09:39:36.494+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Starting ExpenseTrackerMcpApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 24216 (C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\ExpenseTrackerMCP\target\ExpenseTrackerMCP-0.0.1-SNAPSHOT.jar started by kumar in C:\Users\kumar\OneDrive\Desktop\Desktop\Sclera-Projects\expense-tracker\expense-tracker-backend)
+2026-07-28T09:39:36.499+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-07-28T09:39:37.857+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-28T09:39:38.245+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 372 ms. Found 4 JPA repository interfaces.
+2026-07-28T09:39:38.673+05:30  WARN 24216 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:39:38.676+05:30  WARN 24216 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:39:38.691+05:30  WARN 24216 --- [ExpenseTrackerMCP] [main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-07-28T09:39:38.959+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-28T09:39:39.069+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.19.Final
+2026-07-28T09:39:40.044+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-28T09:39:40.101+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-28T09:39:40.340+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/expense-mcp user=SA
+2026-07-28T09:39:40.348+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-28T09:39:40.470+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/expense-mcp]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: EXPENSE-MCP/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-28T09:39:40.696+05:30  WARN 24216 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.apiTokenIssuedAt.
+2026-07-28T09:39:40.697+05:30  WARN 24216 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at com.example.ExpenseTrackerMCP.Entity.BackendUser.lastSync.
+2026-07-28T09:39:41.821+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-28T09:39:41.925+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-28T09:39:42.143+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-28T09:39:45.106+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-07-28T09:39:45.693+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 10
+2026-07-28T09:39:45.694+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-07-28T09:39:45.711+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-07-28T09:39:45.721+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-07-28T09:39:45.733+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-07-28T09:39:46.173+05:30  INFO 24216 --- [ExpenseTrackerMCP] [pool-2-thread-1] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=spring-ai-mcp-client - expense-tracker-mcp, title=expense-tracker-mcp, version=1.0.0, description=null, icons=null, websiteUrl=null]
+2026-07-28T09:39:46.688+05:30  INFO 24216 --- [ExpenseTrackerMCP] [main] c.e.E.ExpenseTrackerMcpApplication       : Started ExpenseTrackerMcpApplication in 11.123 seconds (process running for 12.126)
