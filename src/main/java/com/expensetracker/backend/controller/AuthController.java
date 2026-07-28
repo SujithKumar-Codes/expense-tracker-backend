@@ -12,6 +12,8 @@ import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
@@ -101,6 +103,38 @@ public class AuthController {
         result.put("status", "ok");
         result.put("message", "Login successful! Initial email fetch complete.");
         result.put("email", userEmail);
+        result.put("tenantId", tenantId);
+        result.put("apiToken", apiToken);
+        result.put("authHeader", "X-Expense-Token");
+        return result;
+    }
+
+    @PostMapping("/google")
+    public Map<String, Object> googleLogin(@RequestBody Map<String, Object> request) {
+        Map<String, Object> userInfo = (Map<String, Object>) request.get("userInfo");
+        String email = userInfo != null && userInfo.get("email") != null
+                ? String.valueOf(userInfo.get("email"))
+                : request.get("email") == null ? "" : String.valueOf(request.get("email"));
+
+        if (email.isBlank()) {
+            throw new IllegalArgumentException("Google account email is required.");
+        }
+
+        String tenantId = tenantIdFor(email);
+        String apiToken = UUID.randomUUID() + "." + UUID.randomUUID();
+
+        Optional<User> optionalUser = userRepository.findByEmail(email);
+        User user = optionalUser.orElseGet(User::new);
+        user.setEmail(email);
+        user.setTenantId(tenantId);
+        user.setApiTokenHash(hashToken(apiToken));
+        user.setApiTokenIssuedAt(new Date());
+        userRepository.save(user);
+
+        Map<String, Object> result = new HashMap<>();
+        result.put("status", "ok");
+        result.put("message", "Login successful");
+        result.put("email", email);
         result.put("tenantId", tenantId);
         result.put("apiToken", apiToken);
         result.put("authHeader", "X-Expense-Token");
